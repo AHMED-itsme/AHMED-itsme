@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-hero-dark.svg">
-  <img alt="AHMED-itsme: GitHub profile. Cinematic title card: the camera descends onto a reef grown from the last 52 weeks of contributions, fish named after featured repositories swim past, and a depth gauge settles at 43 metres, the sunlit zone." src="./assets/fathom-hero-light.svg" width="100%">
+  <img alt="AHMED-itsme: GitHub profile. Cinematic title card: the camera descends onto a reef grown from the last 52 weeks of contributions, fish named after featured repositories swim past, and a depth gauge settles at 109 metres, the sunlit zone." src="./assets/fathom-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,14 +13,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/fathom-log-dark.svg">
-  <img alt="The last 365 days as a dive: 43 metres down at one metre per contribution, reaching the sunlit zone. 7 active days, longest streak 3 days, longest break 211 days, 0 followers, 0 stars, 1 year on GitHub. Languages: TypeScript 51%, Python 25%, HTML 12%, Rust 10%, JSON 2%." src="./assets/fathom-log-light.svg" width="100%">
+  <img alt="The last 365 days as a dive: 109 metres down at one metre per contribution, reaching the sunlit zone. 9 active days, longest streak 3 days, longest break 211 days, 0 followers, 0 stars, 1 year on GitHub. Languages: TypeScript 46%, Python 22%, HTML 13%, Rust 11%, CSS 2%." src="./assets/fathom-log-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the dive log</sub></summary>
 
-- **Depth:** one metre per contribution in the last 12 months. 43 m puts you in the sunlit zone. The zones are the ocean’s real ones: sunlit to 200 m, twilight to 1,000 m, midnight to 4,000 m, abyssal to 6,000 m and hadal below that, down to the Challenger Deep at 10,935 m.
+- **Depth:** one metre per contribution in the last 12 months. 109 m puts you in the sunlit zone. The zones are the ocean’s real ones: sunlit to 200 m, twilight to 1,000 m, midnight to 4,000 m, abyssal to 6,000 m and hadal below that, down to the Challenger Deep at 10,935 m.
 - **The descent:** your year as one dive, left to right. The line drops as contributions add up and runs flat through breaks. Each bubble is an active day; bigger bubbles are busier days.
 - **Logbook:** bottom time is active days, longest dive is the longest streak, safety stop is the longest break, visibility is followers, treasure is stars, and time in the water is years on GitHub.
 - **Species spotted:** language share by bytes across public repositories. The Latin is made up.
@@ -33,14 +33,14 @@
 
 #### Sightings
 
-- **[VisionMouse](https://github.com/AHMED-itsme/VisionMouse)** · Hands-free mouse control for Windows using facial gestures. A native Rust rebuild of our team’s PFE project.  
-  <sub>Rust</sub>
-- **[TimeLAB](https://github.com/AHMED-itsme/TimeLAB)** · TimeLAB — ENSIASD Taroudant Academic Timetabling, Approval Workflow & Attendance Platform  
-  <sub>TypeScript</sub>
 - **[the-podium.html](https://github.com/AHMED-itsme/the-podium.html)** · Zero-dependency impromptu & researched public-speaking practice web app with AI topic roulette (Gemini), SVG ring timers, and browser voice recording.  
   <sub>HTML</sub>
-- **[AI-Email-Assistant-n8n](https://github.com/AHMED-itsme/AI-Email-Assistant-n8n)** · Zero-cost automated Gmail triage workflow built with n8n and Google Gemini 2.5 Flash — classifies incoming emails, drafts contextual replies, and stars priority messages.  
-  <sub>JSON</sub>
+- **[ticketforge-studio](https://github.com/AHMED-itsme/ticketforge-studio)** · Visual drag-and-drop event ticket generator with CSV mapping, QR codes, print-ready PDF/PNG batch export, and local WhatsApp Web delivery.  
+  <sub>TypeScript</sub>
+- **[TimeLAB](https://github.com/AHMED-itsme/TimeLAB)** · TimeLAB — ENSIASD Taroudant Academic Timetabling, Approval Workflow & Attendance Platform  
+  <sub>TypeScript</sub>
+- **[VisionMouse](https://github.com/AHMED-itsme/VisionMouse)** · Hands-free mouse control for Windows using facial gestures. A native Rust rebuild of our team’s PFE project.  
+  <sub>Rust</sub>
 
 <p align="center">
 <picture>

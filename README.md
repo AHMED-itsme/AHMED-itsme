@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/swiss-poster-dark.svg">
-  <img alt="AHMED-itsme: GitHub profile. A Swiss-style typographic poster with the name in bold on a twelve-column grid, a red disc, the figure 120 for the contributions of the last twelve months, and the year as 52 weekly bars." src="./assets/swiss-poster-light.svg" width="100%">
+  <img alt="AHMED-itsme: GitHub profile. A Swiss-style typographic poster with the name in bold on a twelve-column grid, a red disc, the figure 125 for the contributions of the last twelve months, and the year as 52 weekly bars." src="./assets/swiss-poster-light.svg" width="100%">
 </picture>
 </p>
 
@@ -12,7 +12,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/swiss-index-dark.svg">
-  <img alt="Index of the last twelve months: 120 contributions, 10 active days, longest streak 4 days, best day 52, 0 stars, 0 followers, on GitHub since 2026. Languages: Rust 35%, TypeScript 34%, Python 16%, HTML 9%, CSS 1%. Contributions per month: JAN 6, FEB 0, MAR 0, APR 0, MAY 0, JUN 0, JUL 0, AUG 3, SEP 0, OCT 0, NOV 0, DEC 111." src="./assets/swiss-index-light.svg" width="100%">
+  <img alt="Index of the last twelve months: 125 contributions, 12 active days, longest streak 4 days, best day 52, 0 stars, 0 followers, on GitHub since 2026. Languages: Rust 35%, TypeScript 34%, Python 16%, HTML 9%, CSS 1%. Contributions per month: JAN 6, FEB 0, MAR 0, APR 0, MAY 0, JUN 0, JUL 0, AUG 3, SEP 0, OCT 0, NOV 0, DEC 116." src="./assets/swiss-index-light.svg" width="100%">
 </picture>
 </p>
 
